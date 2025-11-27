@@ -27,7 +27,7 @@
     "rebuildsass": "npm rebuild node-sass"
   },
   "dependencies": {
-    "@angular/common": "8.1.3",
+    "@angular/common": "19.2.16",
     "@angular/compiler": "8.1.3",
     "@angular/core": "^8.1.3",
     "@angular/forms": "^8.1.3",
